@@ -10,7 +10,7 @@ Let $`0\le c<1/4`$ and $`\lambda=cs^2`$. Choose the real orthogonal
 matrix $`U_0`$ with columns $`v_0`$ and
 $`(-v_{0,1},v_{0,0})^{\mathsf T}`$, indexing components from zero.
 Set $`U_1=XU_0`$ and
-$`L=\operatorname{diag}(\sqrt{1-\lambda},\sqrt{\lambda})`$. Define
+$`L=\mathrm{diag}(\sqrt{1-\lambda},\sqrt{\lambda})`$. Define
 
 ```math
 r=2t\sqrt{\lambda(1-\lambda)},\qquad
@@ -43,7 +43,7 @@ Since the diagonal entries of $`U_1^{\mathsf T}U_0`$ are $`s,-s`$ and
 both off-diagonal entries equal $`t`$, we obtain
 
 ```math
-\operatorname{Tr}D=sk+r\sqrt{1-k^2}=s .
+\mathrm{Tr}D=sk+r\sqrt{1-k^2}=s .
 ```
 
 The last equality follows by substituting

@@ -17,7 +17,7 @@ index and add the positive-flag matrix. This gives
 \end{pmatrix}\ge0 .
 ```
 
-The flag test implies $`|\operatorname{Tr}D-s|\le 2cs^2`$.
+The flag test implies $`|\mathrm{Tr}D-s|\le 2cs^2`$.
 Indeed apply the full diamond-norm bound to the unit trace-norm matrix
 $`|0\rangle\langle1|`$ and test the output against the sign observable of
 operator norm one. The completely bounded trace norm permits non-Hermitian
@@ -33,7 +33,7 @@ onto the orthogonal complement of the target vector. The perturbation
 has operator norm $`O(s^2)`$ and the principal eigenvalue tends to one.
 
 Write $`U_j`$ for an eigenbasis matrix with first column $`u_j`$, and
-$`L_j=\operatorname{diag}(\sqrt{1-\lambda_j},\sqrt{\lambda_j})`$.
+$`L_j=\mathrm{diag}(\sqrt{1-\lambda_j},\sqrt{\lambda_j})`$.
 Positivity implies
 
 ```math
@@ -53,7 +53,7 @@ $`\sqrt c\,s`$, and the last term has two. Taking real parts and
 dividing by $`s`$ gives
 
 ```math
-1\le \operatorname{Re} k+2\sqrt c\,\sqrt{1-|k|^2}+O(s).
+1\le \mathrm{Re} k+2\sqrt c\,\sqrt{1-|k|^2}+O(s).
 ```
 
 For a limiting magnitude $`x`$ we thus have
