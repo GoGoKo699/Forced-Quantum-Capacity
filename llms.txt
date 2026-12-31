@@ -1,0 +1,22 @@
+# Forced quantum capacity
+
+> Two calibrated entanglement-breaking marginals constrain the ordinary
+> quantum capacity available to a receiver holding their joint output.
+
+## Scientific route
+
+- [Overview](README.md) states the exact rate and the calibration example.
+- [Theorem](science/README.md) defines the marginal channels and half diamond tolerance.
+- [Exact case](science/exact.md) determines the flagged instrument and its maximizing input.
+- [Stability](science/stability.md) bounds the residual coherence using Choi positivity.
+- [Realizations](science/realizations.md) control the channel even when both outputs are retained.
+
+## Learning and reproduction
+
+- [Milestones](learning/README.md) connect qubit input tests to coding statements.
+- [Bridge](learning/bridge.md) explains where degradability is needed.
+- [References](references/README.md) distinguish joint communication from output nonlocality.
+- [Checks](verification/README.md) describe the matrix calculations and tolerances.
+
+Codes can depend on the joint memoryless channel. Exact zero overlap differs from the small positive limit.
+At intermediate positive tolerance only the limiting capacity is claimed.
